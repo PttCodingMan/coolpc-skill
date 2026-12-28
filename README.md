@@ -64,3 +64,7 @@ python3 scraper.py --category 主機板 --budget 5000
 ```
 
 輸出為 JSON，快取於 `/tmp/coolpc_catalog.json`。
+
+## 授權
+
+[MIT](LICENSE)
